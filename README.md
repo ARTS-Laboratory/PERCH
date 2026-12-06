@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository has been archived.** All development has been consolidated into the [PERCH Project](https://github.com/ARTS-Laboratory/PERCH). Please visit the PERCH repository for continued development, updated documentation, and system files.
+
 # UAV Understructure Sensor Deployment and Recovery System
 UAV sensor package deployment and retrieval system using electropermanent magnets
 
