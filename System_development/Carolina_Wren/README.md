@@ -1,0 +1,1 @@
+# Carolina WrenThe Carolina Wren is the small-class PERCH UAV, targeting a maximum takeoff weight below 3 kg and focusing on autonomous flight, navigation, and control. It is named after South Carolina's state bird, a year-round resident known for its agility and adaptability.

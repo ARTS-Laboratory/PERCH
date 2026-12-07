@@ -1,0 +1,1 @@
+# Appalachian RavenThe Appalachian Raven is the large-class PERCH UAV, targeting a maximum takeoff weight of 10–25 kg and supporting heavier payloads and more demanding deployment operations. Its name is inspired by the Common Raven, a large, intelligent bird native to the Appalachian Mountains of northwestern South Carolina.

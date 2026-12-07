@@ -1,44 +1,15 @@
-> [!WARNING]
-> **This repository has been archived.** All development has been consolidated into the [PERCH Project](https://github.com/ARTS-Laboratory/PERCH). Please visit the PERCH repository for continued development, updated documentation, and system files.
+<img align="right" src="media/PERCH-logo.png" alt="DOVE logo" width="180"/>
 
-# UAV Understructure Sensor Deployment and Recovery System
-UAV sensor package deployment and retrieval system using electropermanent magnets
+<h1>PERCH: Payload Emplacement, Recovery, and Control Hardware<br><br></h1>
 
-
-## System design:
-Hardware include:
-1. 3D files of UAV frame along with the sensor package retrieval harness.
-2. Wireless electropermanent magnet (EPM) controller PCB design.
-
-Software include:
-1. Arduino code for NRF24L01 wireless transmitter
-2. Arduino code for NRF24L01 wireless receiver
-
-
-## Overview:
-The system is designed to take in user input directly from a PWM 2.4 GHz receiver and issue commands to the two electropermanent magnets securing the package either to the UAV or the structure on demand.
-
-
+The PERCH Project focuses on the autonomous deployment and recovery of payloads on structures using UAVs.
 
 <p align="center">
-<img src="media/UAV.jpg" alt="drawing" width="600"/>
+<a href="https://www.youtube.com/watch?v=qVO6xkV0LvI&ab_channel=ARTS-LabattheUniversityofSouthCarolina"><img src="media/UAV_under_bridge.png" alt="UAV deploying sensor under bridge" width="500"></a>  
 </p>
 <p align="center">
-Figure 1: Sensor package deployment under a pedestrian bridge using the UAV Sensor Package Delivery System and showing sensor package and electropermanent magnet configuration.
+Video of UAV deploying a sensor package in the Rock Branch Creek at the University of South Carolina. UAV under manual control. Click the image to view the video on YouTube. 
 </p>
-
-
-
-<p align="center">
-<img src="media/system.jpg" alt="drawing" width="350"/>
-</p>
-<p align="center">
-Figure 2: The UAV Sensor Package Delivery System. 
-</p>
-
-
-
-
 
 
 ## Licensing and Citation
@@ -55,17 +26,20 @@ This work is licensed under a
 
 Cite as:
 
-@Misc{ARTSLabUavUnderstructureSensor,    
-  author = {ARTS-Lab},  
-  howpublished = {GitHub},  
-  title  = {{UAV} Understructure Sensor Deployment and Recovery System},   
-  groups = {ARTS-Lab},    
-  url    = {https://github.com/ARTS-Laboratory/UAV-Understructure-Sensor-Deployment-and-Recovery-System},   
+@Misc{ARTSLabPerchPayloadEmplacement,     
+  author = {{ARTS-L}ab},  
+  howpublished = {GitHub},    
+  title  = {{PERCH}: Payload Emplacement, Recovery, and Control Hardware},    
+  groups = {{ARTS-L}ab},    
+  url    = {https://github.com/ARTS-Laboratory/PERCH},   
+  note        = {Accessed: Month dd, yyyy},   
 }
 
 
+
+
 <p align="center">
-<img src="media/QR-code.png" alt="drawing" width="200"/>
+<img src="media/QR-for-ARTS-Laboratory.png" alt="drawing" width="200"/>
 </p>
 <p align="center">
 QR code for repo.
